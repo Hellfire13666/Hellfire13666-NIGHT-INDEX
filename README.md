@@ -94,33 +94,29 @@ Fourteen guided studies encourage comparing independent sources and distinguishi
 
 ## ◈ LINUX INSTALLATION
 
-Download the original v1.2.0 Linux ZIP from the [Releases page](https://github.com/Hellfire13666/Hellfire13666-NIGHT-INDEX/releases) once the release asset is published.
+**[DOWNLOAD NIGHT INDEX v1.2.0 • LINUX ZIP](https://github.com/Hellfire13666/Hellfire13666-NIGHT-INDEX/releases/download/v1.2.0/Night-Index-1.2.0-Linux.zip)**
 
-Extract the ZIP and open a terminal inside the extracted release directory.
+Extract the release ZIP and open a terminal inside the `Night-Index-1.2.0` folder.
 
-```bash
-bash install.sh
-```
+### ONE-PASTE INSTALL
 
-Check the installation:
+The original release guide provides these three commands together:
 
 ```bash
-~/.local/bin/nightindex --check
-```
-
-Launch the archive:
-
-```bash
+bash install.sh &&
+~/.local/bin/nightindex --check &&
 ~/.local/bin/nightindex
 ```
 
-Requires Bash, GNU coreutils, xdg-utils, unzip and a modern browser. No sudo or API key required.
+Requires Bash, GNU coreutils, xdg-utils, unzip and a modern browser. No sudo, server, browser extension or API key required. The installer stops if the destination already exists.
+
+Use the desktop shortcut or Education menu to reopen the archive.
 
 ### Portable edition
 
-Open `index.html` from the extracted folder, keeping its artwork directory alongside it.
+Open `index.html` in the extracted folder, keeping the artwork directory alongside it.
 
-### Existing v1.1.0 installations
+### Upgrade from v1.1.0
 
 ```bash
 bash upgrade.sh
@@ -128,7 +124,7 @@ bash upgrade.sh
 
 ### Release record
 
-Version 1.2.0 contains 100 historical study topics. Hosted access may require owner permission.
+Version 1.2.0 contains 100 historical study topics. [Official release notes and assets](https://github.com/Hellfire13666/Hellfire13666-NIGHT-INDEX/releases/tag/v1.2.0). Hosted access may require owner permission.
 
 Historical education and public-source reading, not operational activity. Wikipedia excerpts in the original dashboard are attributed to Wikipedia contributors under CC BY-SA 4.0.
 
