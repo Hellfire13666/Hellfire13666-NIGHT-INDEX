@@ -1,62 +1,58 @@
 <div align="center">
 
-# ☾ NIGHT INDEX ☽
+# ☾ N I G H T · I N D E X ☽
 
-### GLITCHBYTE PHANTOM LABS // THE LIVING ARCHIVE
+**G L I T C H B Y T E　 P H A N T O M　 L A B S**
 
-![Release](https://img.shields.io/badge/RELEASE-1.2.0-39ff14?style=for-the-badge&labelColor=07110b)
-![Topics](https://img.shields.io/badge/STUDY_TOPICS-100-39ff14?style=for-the-badge&labelColor=07110b)
-![Archive](https://img.shields.io/badge/PUBLIC_SOURCES-HISTORY-39ff14?style=for-the-badge&labelColor=07110b)
+`PUBLIC HISTORY ARCHIVE / VOL. 1.2.0`
 
 *The internet forgets. The archive remembers.*
 
-[Enter the hosted archive](https://glitchbyte-night-index.glitchbyterosie.chatgpt.site/) · [Original artwork](https://glitchbyte-night-index.glitchbyterosie.chatgpt.site/art/wallpaper.png)
+### [◈ ENTER THE NIGHT INDEX ◈](https://glitchbyte-night-index.glitchbyterosie.chatgpt.site/)
+
+**100 TOPICS　·　8 DIRECTORIES　·　14 GUIDED STUDIES**
 
 </div>
 
-```text
-╔══════════════════════════════════════════════╗
-║ NIGHT INDEX // HISTORICAL READING TERMINAL    ║
-║ ARCHIVE: 100 TOPICS / 8 DIRECTORIES          ║
-║ MODE: PUBLIC-SOURCE EDUCATION                ║
-╚══════════════════════════════════════════════╝
-```
+---
 
-## ◈ Archive directories
+## 🦋 Beyond the surface
+
+An underground reading room for the history of hacker culture, forgotten communities, digital folklore, cryptic mysteries and independent publishing. Explore the historical record through public sources, compare accounts and preserve your reading trail.
+
+## ◈ The archive
 
 | Directory | Topics |
-|---|---:|
-| Hacker collectives | 18 |
-| Incident history | 9 |
-| CTF & rankings | 7 |
-| Imageboard history | 23 |
-| Cults & movements | 15 |
-| Mysteries | 10 |
-| Crypto culture | 8 |
-| Zines & activism | 10 |
+|:--|--:|
+| ☠ Hacker collectives | 18 |
+| ⚡ Incident history | 9 |
+| ♜ CTF & rankings | 7 |
+| ◉ Imageboard history | 23 |
+| ☾ Cults & movements | 15 |
+| ⌘ Mysteries | 10 |
+| ◇ Crypto culture | 8 |
+| ✒ Zines & activism | 10 |
 
-## ◈ Inside the reading room
+## ◈ The reading terminal
 
-NIGHT INDEX explores hacker history, internet folklore, underground publishing and digital culture through historical context and public reading sources. The existing edition includes a green CRT interface, original skull-moth artwork, topic filters, reading lists, notes, text exports and fourteen guided studies.
+Green CRT interface · Skull-moth artwork · Topic search · Saved articles · Personal notes · Reading exports · Guided historical studies.
 
-The hosted edition may require owner access. Local release files have not yet been uploaded to this repository.
+The hosted edition may require owner access. The original Linux and portable editions are preserved separately; their files have not yet been uploaded here.
 
-## ◈ Research principles
+## ◈ Field notes
 
-Compare independent sources. Separate documented events from folklore, allegations and speculation. Study controversial communities critically, without endorsing their conduct. This archive is intended for historical education, not operational activity.
+Compare independent accounts. Distinguish historical evidence from folklore, allegations and speculation. Study controversial communities critically. NIGHT INDEX is a historical education archive, not an operational toolkit.
 
 Wikipedia excerpts in the original dashboard are attributed to Wikipedia contributors under CC BY-SA 4.0.
-
-## ◈ Preservation
-
-Version 1.2.0 is the existing 100-topic edition. Future historical additions are planned without replacing its visual identity.
 
 ---
 
 <div align="center">
 
-**GLITCHBYTE PHANTOM LABS**
+**NIGHT INDEX / 1.2.0**
 
-☾ EXPLORE · DISCOVER · PRESERVE ☽
+*Explore the forgotten. Preserve the record.*
+
+[GLITCHBYTE PHANTOM LABS](https://github.com/Hellfire13666)
 
 </div>
