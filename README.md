@@ -92,9 +92,43 @@ Fourteen guided studies encourage comparing independent sources and distinguishi
 
 </div>
 
-## ◈ RELEASE RECORD
+## ◈ LINUX INSTALLATION
 
-Version 1.2.0 is the preserved 100-topic edition. Linux and portable HTML release files are maintained separately and have not yet been uploaded here. Hosted access may require owner permission.
+Download the original v1.2.0 Linux ZIP from the [Releases page](https://github.com/Hellfire13666/Hellfire13666-NIGHT-INDEX/releases) once the release asset is published.
+
+Extract the ZIP and open a terminal inside the extracted release directory.
+
+```bash
+bash install.sh
+```
+
+Check the installation:
+
+```bash
+~/.local/bin/nightindex --check
+```
+
+Launch the archive:
+
+```bash
+~/.local/bin/nightindex
+```
+
+Requires Bash, GNU coreutils, xdg-utils, unzip and a modern browser. No sudo or API key required.
+
+### Portable edition
+
+Open `index.html` from the extracted folder, keeping its artwork directory alongside it.
+
+### Existing v1.1.0 installations
+
+```bash
+bash upgrade.sh
+```
+
+### Release record
+
+Version 1.2.0 contains 100 historical study topics. Hosted access may require owner permission.
 
 Historical education and public-source reading, not operational activity. Wikipedia excerpts in the original dashboard are attributed to Wikipedia contributors under CC BY-SA 4.0.
 
