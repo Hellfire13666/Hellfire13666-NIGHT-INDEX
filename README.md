@@ -30,14 +30,51 @@ Explore public historical sources through a green CRT reading terminal with save
 </td></tr>
 </table>
 
-## ◈ DIRECTORY MATRIX
+## ◈ EXPLORE THE ARCHIVE
 
-| Archive sector | Topics | Archive sector | Topics |
-|:--|--:|:--|--:|
-| ☠ Hacker collectives | 18 | ◉ Imageboard history | 23 |
-| ⚡ Incident history | 9 | ☾ Cults & movements | 15 |
-| ♜ CTF & rankings | 7 | ⌘ Mysteries | 10 |
-| ◇ Crypto culture | 8 | ✒ Zines & activism | 10 |
+> **100 historical study topics across eight distinct collections.** Follow the documented record, compare sources and discover the forgotten corners of digital culture.
+
+### ☠ HACKER COLLECTIVES
+`18 STUDY TOPICS`
+
+The history, identities, public claims and cultural influence of hacker collectives and early computer communities.
+
+### ⚡ INCIDENT HISTORY
+`09 STUDY TOPICS`
+
+Historic digital disruptions, their documented consequences and the difference between contemporary fears and recorded events.
+
+### ♜ CTF & RANKINGS
+`07 STUDY TOPICS`
+
+Competition history, archived standings, scoring traditions and the evolution of cybersecurity education.
+
+### ◉ IMAGEBOARD HISTORY
+`23 STUDY TOPICS`
+
+The origins, evolution, migrations and distinctive cultures of internet imageboards.
+
+### ☾ CULTS & MOVEMENTS
+`15 STUDY TOPICS`
+
+Historical movements, belief systems, coercive control and the importance of comparing testimony with independent reporting.
+
+### ⌘ MYSTERIES & DIGITAL FOLKLORE
+`10 STUDY TOPICS`
+
+Cryptic internet phenomena, unresolved stories and the boundary between documented evidence and speculation.
+
+### ◇ CRYPTO CULTURE
+`08 STUDY TOPICS`
+
+The history of digital privacy, cypherpunk ideas and early electronic currency.
+
+### ✒ ZINES & ACTIVISM
+`10 STUDY TOPICS`
+
+Independent publications, manifestos, digital activism and the evolution of underground writing.
+
+---
 
 ## ◈ THE READING TERMINAL
 
